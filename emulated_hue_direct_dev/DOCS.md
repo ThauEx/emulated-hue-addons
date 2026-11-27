@@ -1,8 +1,8 @@
 # Emulated Hue (Direct ESPHome) - DEV
 
 Development build of the add-on, used to try a work-in-progress branch of
-emulated-hue-core (currently `hass-client-upstream`: the original `hass-client`
-instead of the dead fork) before it replaces the regular add-on. It uses the same ports and the same `/config/hass-emulated-hue`
+emulated-hue-core (currently `hue-compat-fixes`: the original `hass-client`, the
+Home Assistant colour temperature in kelvin and other fixes) before it replaces the regular add-on. It uses the same ports and the same `/config/hass-emulated-hue`
 data as the regular add-on, so **stop the regular add-on before starting this
 one** and the other way round.
 
