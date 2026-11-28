@@ -18,4 +18,4 @@ The add-on's `version` field is pinned to a specific `emulated-hue-core` image t
 
 ## Dev add-on
 
-**Emulated HUE (Direct ESPHome) DEV** installs a build of a work-in-progress branch of `emulated-hue-core` (currently `hue-compat-fixes`: the original `hass-client`, the Home Assistant colour temperature in kelvin and other fixes), so changes can be tried in Home Assistant before they reach the regular add-on. It shares ports and data with the regular add-on, so only run one of the two at a time. Its `version` points at `<branch>-<short commit SHA>` and is bumped the same way.
+**Emulated HUE (Direct ESPHome) DEV** installs a build of a work-in-progress branch of `emulated-hue-core` (currently `static-frames`: no repeated identical stream frames, plus the original `hass-client` and the Home Assistant colour temperature in kelvin), so changes can be tried in Home Assistant before they reach the regular add-on. It shares ports and data with the regular add-on, so only run one of the two at a time. Its `version` points at `<branch>-<short commit SHA>` and is bumped the same way.
